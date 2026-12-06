@@ -147,6 +147,7 @@ h2 span { color: var(--fern-deep); }
 .orbit-visual { background: var(--night); color: var(--paper); }
 .causal-visual { background: var(--kiwi); }
 .visual-topline, .visual-bottomline { display: flex; align-items: center; justify-content: space-between; gap: 12px; font: 600 14px/1.4 var(--display); }
+.visual-topline > :last-child, .visual-bottomline > :last-child { flex-shrink: 0; }
 .formula { font-family: Manrope, sans-serif; font-weight: 700; }
 .project-visual > svg { width: 100%; }
 .research-content { display: flex; flex-direction: column; flex: 1; padding: 26px; }
@@ -162,7 +163,7 @@ h2 span { color: var(--fern-deep); }
 .project-links a:hover { text-decoration-style: wavy; }
 .project-links a:first-child { color: var(--fern-deep); }
 .subsection-heading { display: flex; justify-content: space-between; align-items: center; gap: 24px; margin: 54px 0 20px; }
-.subsection-heading h3 { font-size: 28px; font-weight: 700; }
+.subsection-heading h3 { font-size: 28px; font-weight: 700; line-height: 1.15; }
 .subsection-heading .eyebrow { color: var(--ink-soft); }
 .tool-card { display: flex; flex-direction: column; padding: 24px 26px; border: 4px solid var(--ink); border-radius: 26px; box-shadow: 7px 7px 0 var(--ink); transition: transform .2s, box-shadow .2s; }
 .tool-card:nth-child(1) { background: var(--kowhai); }
