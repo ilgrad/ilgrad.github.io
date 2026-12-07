@@ -1,7 +1,7 @@
 # Ilia Gradina — personal website
 
 A static, responsive portfolio for [ilgrad.github.io](https://ilgrad.github.io/).
-No build step, external scripts, analytics, or runtime dependencies.
+No build step, JavaScript, analytics, or runtime dependencies.
 
 ## Preview locally
 
@@ -13,11 +13,15 @@ Open http://localhost:8000. The site also works by opening index.html directly.
 
 ## Files
 
-- index.html — biography, project descriptions, and links.
-- styles.css — responsive layout, print styles, and reduced-motion support.
-- site.js — deterministic k-means illustration on synthetic points, not a BETULA benchmark;
-  Barnsley fern; platypus facts.
-- assets/ — favicon, social card, and self-hosted Manrope and Fredoka fonts (SIL Open Font License).
+- index.html — biography, projects, papers, upstream contributions, and links.
+- styles.css — responsive layout, dark mode (follows the system setting), and print styles.
+- assets/ — favicon, portrait, social card, the moonlit peaks in the footer
+  corner (moonlight.svg), and the self-hosted Manrope and EB Garamond fonts (SIL
+  Open Font License).
+- tools/draw_moonlight.py — draws the moonlit peaks. The output is deterministic;
+  after a change, regenerate them from this directory:
+
+      uv run --no-project python tools/draw_moonlight.py
 
 Project links and text are intentionally static: the page makes no GitHub API
 requests and does not depend on rate limits or a third-party service.
